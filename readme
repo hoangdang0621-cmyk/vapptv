@@ -1,0 +1,7 @@
+echo "# vapptv" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/hoangdang0621-cmyk/vapptv.git
+git push -u origin main
